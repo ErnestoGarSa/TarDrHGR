@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+main {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.drGarcia {
+  background-image: url(./public/drGarciaFondo.png);
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.drGarcia div {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.color_boton {
+  background-color: blueviolet;
+  color: white;
+}
+.color_boton:hover {
+  background-color: indigo;
+  color: white;
+}
