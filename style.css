@@ -10,9 +10,6 @@ main {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.drGarcia {
   background-image: url(./public/drGarciaFondo.png);
   background-size: cover;
   display: flex;
@@ -22,7 +19,7 @@ main {
   gap: 1rem;
 }
 
-.drGarcia div {
+main div {
   width: 100%;
   display: flex;
   justify-content: space-around;
